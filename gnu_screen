@@ -1,0 +1,52 @@
+https://www.gnu.org/software/screen/manual/screen.html
+
+screen -r
+screen -r sessionname
+Resume a detached screen session. No other options (except combinations with ‘-d’ or ‘-D’) may be specified, though the session name (see Session Name) may be needed to distinguish between multiple detached screen sessions.
+If that's the only session running (which is typical for novices) you can reattach with Ctrl-a r.
+
+C-a "
+
+    (windowlist -b)
+    Present a list of all windows for selection. See Selecting.
+
+Command: next
+
+    (C-a SPC, C-a n, C-a C-n)
+    Switch to the next window. This command can be used repeatedly to cycle through the list of windows. (On some terminals, C-SPC generates a NUL character, so you must release the control key before pressing space.) 
+
+Command: prev
+
+    (C-a p, C-a C-p, C-a C-h, C-a Backspace)
+    Switch to the previous window (the opposite of C-a n). 
+
+Command: other
+
+    (C-a C-a)
+    Switch to the last window displayed. Note that this command defaults to the command character typed twice, unless overridden. For instance, if you use the option ‘-e]x’, this command becomes ]] (see Command Character). 
+
+C-a C-c
+
+    (screen)
+    Create a new window with a shell and switch to that window. See Screen Command.
+
+Command: select [n |-|.]
+
+    (C-a n, C-a ')
+    Switch to the window with the number n. If no window number is specified, you get prompted for an identifier. This can be a window name (title) or a number. When a new window is established, the lowest available number is assigned to this window. Thus, the first window can be activated by select 0; there can be no more than 10 windows present simultaneously (unless screen is compiled with a higher MAXWIN setting). There are two special arguments, select - switches to the internal blank window and select . switches to the current window. The latter is useful if used with screen’s -X option.
+
+Command: title [windowtitle]
+
+    (C-a A)
+    Set the name of the current window to windowtitle. If no name is specified, screen prompts for one. 
+    
+Command: detach
+
+    (C-a d, C-a C-d)
+    Detach the screen session (disconnect it from the terminal and put it into the background). A detached screen can be resumed by invoking screen with the -r option (see Invoking Screen). The -h option tells screen to immediately close the connection to the terminal (‘hangup’). 
+    
+Command: password [crypted_pw]
+
+    (none)
+    Present a crypted password in your .screenrc file and screen will ask for it, whenever someone attempts to resume a detached session. This is useful, if you have privileged programs running under screen and you want to protect your session from reattach attempts by users that managed to assume your uid. (I.e. any superuser.) If no crypted password is specified, screen prompts twice a password and places its encryption in the paste buffer. Default is ‘none’, which disables password checking. 
+
