@@ -13,3 +13,6 @@ https://archive.org/download/ef_SEGA_GDI_USA/Dreamcast GDI USA/
 Тут в торрент файле есть дамп предположительно этого рома
 https://archive.org/details/RedumpSegaDreamcast20160613
 
+md5 суммы
+https://dcemulation.org/dumpcast/viewtopic.php?t=1524
+http://redump.org/disc/2877/
