@@ -10,11 +10,11 @@ env=env1
 conda create -n $env
 conda activate $env
 
-conda install "libblas=*=*mkl" ipython ipykernel numpy scipy sympy
+conda install "libblas=*=*mkl" ipython ipykernel numpy scipy sympy numba
 pip install matplotlib pyqtgraph
+pip install PyQt5-sip
 
 pip install PyQt-builder
-# pip install PyQt5-sip
 sudo apt install libqt5svg5-dev libqt5opengl5-dev
 
 wget https://files.pythonhosted.org/packages/8e/a4/d5e4bf99dd50134c88b95e926d7b81aad2473b47fde5e3e4eac2c69a8942/PyQt5-5.15.4.tar.gz
