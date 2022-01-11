@@ -1,5 +1,5 @@
 
-# install pyqt5 sdist
+# install pyqt5 from sdist
 
 https://conda-forge.org/docs/maintainer/knowledge_base.html#switching-blas-implementation
 https://www.riverbankcomputing.com/static/Docs/PyQt5/installation.html#installing-from-wheels
